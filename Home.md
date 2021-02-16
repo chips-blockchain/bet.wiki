@@ -25,7 +25,7 @@ The aim of this project is to provide the necessary bet API's which are sufficie
 
 Bet is the implementation of the Pangea protocol which nees LN and CHIPS. The installation of [LN](https://github.com/chips-blockchain/lightning) and [CHIPS](https://github.com/chips-blockchain/chips) must be done before proceeding to play with bet.
 
-If you would like to learn more please refer to the [Pangea Protocol Whitepaper](https://raw.githubusercontent.com/chips-blockchain/bet/master/docs/Unsolicited_PANGEA_WP.pdf)
+If you would like to learn more please refer to the [Pangea Protocol Whitepaper](https://github.com/chips-blockchain/bet/blob/master/docs/Unsolicited_PANGEA_WP.pdf)
 
 #### The game - Terms
 
