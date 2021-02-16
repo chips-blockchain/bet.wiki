@@ -3,21 +3,23 @@ Welcome to the bet wiki!
 This wiki focuses on ongoing development progress and initial protocol specific documentation on blockchain based Pangea Poker game.
 You can find other developer resources on [https://docs.chips.cash](https://docs.chips.cash).
 
-### Introduction
+## Introduction
 
-- Pangea Poker Basics
-  - [Overview](#pangea-poker-basics---overview)
-  - Features
-  - Protocol
-  - Project History
-- Architecture and Cryptography
-  - Current Design
-  - Current Issues
-  - Roadmap
-  - Strategy
-  - End Goal
+- [Pangea Poker Basics](#pangea-poker-basics)
+  - [Overview](#overview)
+  - [Features](#features)
+  - [Protocol](#protocol)
+  - [Project History](#project-history)
+- [Architecture and Cryptography](#architecture-and-cryptography)
+  - [Current Design](#current-design)
+  - [Current Issues](#current-issues)
+  - [Roadmap](#roadmap)
+  - [Strategy](#strategy)
+  - [End Goal](#end-goal)
 
-#### Pangea Poker Basics - Overview
+## Pangea Poker Basics
+
+#### Overview
 
 The aim of this project is to provide the necessary bet API's which are sufficient to play poker from the command line. The initial draft of the game written by jl777 is [here](./docs/BET_Initial_Draft.md).
 
@@ -50,3 +52,30 @@ Once the `DCV` receives the messages it publishes it via `NN_PUB` and since Play
 </p>
 
 Source: Pangea Protocol Whitepaper (authors: [sg777](https://github.com/sg777), [jl777](https://github.com/jl777/))
+
+#### Features
+TODO
+
+#### Protocol
+TODO
+
+#### Project History
+TODO
+
+
+## Architecture and Cryptography
+
+#### Current Design
+TODO
+
+#### Current Issues
+TODO
+
+#### Roadmap
+TODO
+
+#### Strategy
+TODO
+
+#### End Goal
+TODO
