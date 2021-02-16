@@ -21,7 +21,7 @@ You can find other developer resources on [https://docs.chips.cash](https://docs
 
 #### Overview
 
-The aim of this project is to provide the necessary bet API's which are sufficient to play poker from the command line. The initial draft of the game written by jl777 is [here](./docs/BET_Initial_Draft.md).
+The aim of this project is to provide the necessary bet API's which are sufficient to play poker from the command line. The initial draft of the game written by jl777 is [here](https://github.com/chips-blockchain/bet/blob/master/docs/BET_Initial_Draft.md).
 
 Bet is the implementation of the Pangea protocol which nees LN and CHIPS. The installation of [LN](https://github.com/chips-blockchain/lightning) and [CHIPS](https://github.com/chips-blockchain/chips) must be done before proceeding to play with bet.
 
